@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Replace REPLACE-WITH-DOMAIN before launch.
+Sitemap: https://REPLACE-WITH-DOMAIN/sitemap.xml
